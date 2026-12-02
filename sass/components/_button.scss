@@ -1,0 +1,42 @@
+@use "../utilities/variables" as v;
+
+.btn {
+    width: fit-content;
+    margin: 0.8rem 0;
+    display: inline-block;
+    padding: 16px 27px;
+    background: linear-gradient(45deg, #EF233C, #9b0e1e);
+    color: v.$texto;
+    font-family: v.$f-texto;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 10px;
+
+    transition: all 0.5s ease;
+
+    &:hover {
+        transform: scale(1.1);
+        box-shadow: 7px 5px 22px #c1162a;
+    }
+}
+
+.btn-simple {
+    width: fit-content;
+    margin: 0.8rem 0;
+    display: inline-block;
+    padding: 16px 27px;
+    background-color: #171717b7;
+    border: 2px solid #242424df;
+    color: v.$texto;
+    font-family: v.$f-texto;
+    font-size: 1.4rem;
+    font-weight: 700;
+    border-radius: 10px;
+
+    transition: all 0.5s ease;
+
+    &:hover {
+        transform: scale(1.1);
+        box-shadow: 7px 5px 22px #1c0104;
+    }
+}

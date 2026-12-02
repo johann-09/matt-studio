@@ -1,0 +1,115 @@
+@use "../utilities/variables" as v;
+
+.obras-seccion {
+    background: v.$fondo-p;
+    border-top: 1px solid #2c2c2cdf;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.container-obras {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.tit-sec-obras {
+    font-family: v.$f-titulo;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: v.$texto;
+    margin-top: 1rem;
+}
+
+.img-container {
+    display: flex;
+    flex-direction: column;
+    gap: 2.4rem;
+    padding: 1.8rem 0;
+    border-bottom: 1px solid #2c2c2cdf;
+}
+
+.img-card {
+    position: relative;
+    overflow: hidden;
+    border-radius: 7px;
+    border: 1px solid #2c2c2cdf;
+}
+
+.img-item {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+
+    transition: all 0.4s ease;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+
+.img-info {
+    position: absolute;
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 1.5rem;
+    background: linear-gradient(to top, #00000072, #00000000);
+}
+
+.img-number {
+    font-family: v.$f-texto;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.img-tit {
+    font-family: v.$f-titulo;
+    font-size: 1.6rem;
+    font-weight: 600;
+    color: v.$texto;
+}
+
+.img-desc {
+    font-family: v.$f-texto;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: v.$texto-s;
+}
+
+.img-card:hover .img-item {
+    transform: scale(1.1);
+}
+
+.container-texto-editorial {
+    margin-top: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.2rem;
+    padding: 1rem 0;
+}
+
+.texto-editorial h2 {
+    font-family: v.$f-especial;
+    font-size: 1.9rem;
+    font-weight: 600;
+    color: v.$rojo;
+    margin-top: 0.8rem;
+}
+
+.container-texto-editorial p {
+    font-family: v.$f-texto;
+    font-size: 1.4rem;
+    font-weight: 500;
+    color: v.$texto-s;
+}
+
+.texto-editorial {
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+}

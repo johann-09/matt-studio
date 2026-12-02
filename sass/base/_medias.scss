@@ -1,0 +1,41 @@
+@use "../utilities/variables" as v;
+
+/* Promedio estándar de desktop / laptop */
+@media (min-width: 1024px) {
+
+    // HERO
+
+    .hero-seccion {
+        justify-content: flex-start;
+    }
+
+    .container-hero {
+        padding: 3rem 2rem;
+    }
+
+    .etiqueta span {
+        font-size: 0.9rem;
+    }
+
+    .hero-seccion h1 {
+        font-size: 3rem;
+        max-width: 60%;
+        margin: 1rem 0;
+    }
+
+    .hero-seccion p {
+        font-size: 1.2rem;
+        max-width: 55%;
+        margin: 0.8rem 0;
+    }
+
+    .btn {
+        font-size: 1.4rem;
+        padding: 1rem 1.4rem;
+    }
+
+    .btn-simple {
+        font-size: 1.4rem;
+        padding: 1rem 1.4rem;
+    }
+}

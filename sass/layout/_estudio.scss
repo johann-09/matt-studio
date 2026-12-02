@@ -1,0 +1,123 @@
+@use "../utilities/variables" as v;
+
+.estudio-seccion {
+    background-color: #0E0E10;
+    background-image:
+        radial-gradient(circle at 80% 25%,
+            rgba(239, 35, 60, 0.08) 0%,
+            rgba(20, 20, 23, 0.65) 42%,
+            rgba(14, 14, 16, 0.98) 78%),
+        linear-gradient(to bottom,
+            #0E0E10 0%,
+            #190402 50%,
+            #460606 100%);
+    border-top: 1px solid #27272A;
+    padding: 3rem 1rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.container-estudio {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.estudio-img {
+    position: relative;
+    overflow: hidden;
+}
+
+.matt-img {
+    width: 100%;
+    aspect-ratio: 4 / 5;
+    object-fit: cover;
+    display: block;
+    border-radius: 8px;
+
+    transition: all 0.4s ease;
+
+    &:hover {
+        transform: scale(1.1);
+    }
+}
+
+.eti-city {
+    position: absolute;
+    bottom: 3rem;
+    left: 1rem;
+    background-color: #190101;
+    color: v.$texto;
+    padding: 0.8rem 1.2rem;
+    text-transform: uppercase;
+    font-weight: 500;
+    font-family: v.$f-titulo;
+    font-size: 1.4rem;
+    border-left: 4px solid #9d1f2e;
+    border-radius: 5px;
+}
+
+.estudio-info {
+    display: flex;
+    flex-direction: column;
+    gap: 1.6rem;
+}
+
+.tit-sec-estudio {
+    font-family: v.$f-titulo;
+    font-size: 2.4rem;
+    font-weight: 600;
+    color: v.$texto;
+    margin-top: 1rem;
+}
+
+.desc-estudio {
+    font-family: v.$f-texto;
+    font-size: 1.6rem;
+    color: v.$texto-s;
+    line-height: 1.8;
+}
+
+.cont-cards {
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+}
+
+.card-info {
+    background: linear-gradient(160deg,
+    #121215 0%,
+    #121215 33%,
+    #18181c 63%,
+    #270207 93%,
+    #3b060c 100%);
+    border-radius: 7px;
+    border: 1px solid #343434df;
+    padding: 1.6rem;
+    display: flex;
+    flex-direction: column;
+    gap: 0.8rem;
+
+    transition: all 0.4s ease;
+
+    
+    &:hover {
+        transform: translateY(-5px);
+        border: 1px solid #960818;
+    }
+}
+
+.card-info h3 {
+    font-family: v.$f-titulo;
+    font-size: 1.6rem;
+    font-weight: 400;
+    color: v.$texto;
+}
+
+.card-info p {
+    font-family: v.$f-texto;
+    font-size: 1.3rem;
+    color: v.$texto-s;
+    line-height: 1.6;
+}

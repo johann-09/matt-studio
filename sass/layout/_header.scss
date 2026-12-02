@@ -1,0 +1,21 @@
+@use "../utilities/variables" as v;
+
+.navbar {
+    position: fixed;
+    top: 0;
+    left: 0;
+    width: 100%;
+    z-index: 30;
+    background: linear-gradient(to bottom, #0e0e10e6, #0e0e1000);
+}
+
+.container-header {
+    background-color: transparent;
+    padding: 1rem;
+}
+
+.container-header a {
+    font-family: v.$f-titulo;
+    font-size: 2.3rem;
+    color: v.$texto;
+}

@@ -1,0 +1,54 @@
+@use "../utilities/variables" as v;
+
+.hero-seccion {
+    display: flex;
+    justify-content: center;
+    align-items: end;
+    background: linear-gradient(to bottom, #12121211, #171717c1),url(../img/hero-city.webp) center 35% / cover no-repeat;
+    min-height: 100vh;
+    width: 100%;
+}
+
+.container-hero {
+    margin: 3rem 1rem;
+}
+
+.rojo {
+    color: v.$rojo;
+}
+
+.hero-seccion h1 {
+    margin: 1.2rem 0;
+    max-width: 75%;
+    color: v.$texto;
+    font-family: v.$f-titulo;
+    font-size: 2.3rem;
+    font-weight: 600;
+}
+
+.hero-seccion p {
+    margin: 0;
+    max-width: 90%;
+    color: v.$texto-s;
+    font-family: v.$f-texto;
+    font-size: 1.4rem;
+    font-weight: 500;
+}
+
+.btn-container {
+    display: flex;
+    flex-direction: row;
+    justify-content: flex-start;
+    gap: 15px;
+}
+
+.etiqueta span {
+    font-family: v.$f-texto;
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: v.$texto-s;
+    background-color: #171717df;
+    padding: 6px 8px;
+    border-radius: 5px;
+    border: 2px solid #242424df;
+}
